@@ -1512,6 +1512,16 @@
         formLogin.addEventListener('submit', handleLogin);
       }
     });
+    
+    const gasUrl = "https://script.google.com/macros/s/AKfycbwd6Z-EIY8Vt7-fudMZR9MM1NXb3Ye1xK1mMNh5ivLMXmKpRsMHv99UD7chAWEEwWOD/exec";
+
+    fetch(gasUrl)
+      .then(response => response.json())
+      .then(data => {
+        console.log(data);
+        document.getElementById('content').innerText = JSON.stringify(data, null, 2);
+      })
+      .catch(error => console.error('Error:', error));
   </script>
 </body>
 </html>
