@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <base target="_top">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POSPQ JABAR 2026 - SIM Lomba LPQ</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Google Font Amiri untuk Kaligrafi Arab -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .glass-effect { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+  </style>
+  
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800 antialiased">
+  <!-- Aksen Dekoratif Latar Belakang -->
+  <div class="absolute inset-0 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none"></div>
+  <div class="absolute -top-32 -left-32 w-96 h-96 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+  <!-- HALAMAN UTAMA (WELCOME PAGE - FULL REFINED EXECUTIVE LIGHT THEME) -->
+  <main id="welcome-page" class="fixed inset-0 z-40 w-full h-full min-h-screen bg-gradient-to-br from-slate-50 via-emerald-50/70 to-teal-100/90 text-slate-800 flex flex-col items-center justify-between p-4 sm:p-6 lg:p-8 overflow-y-auto">
+    
+    <!-- Ambient Pattern Background -->
+    <div class="absolute inset-0 bg-[radial-gradient(#059669_1.2px,transparent_1.2px)] [background-size:24px_24px] opacity-15 pointer-events-none"></div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[220px] bg-emerald-300/25 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 right-1/4 w-[350px] h-[180px] bg-amber-300/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- 1. HEADER BISMILLAH (Terpisah rapi dengan margin khusus) -->
+    <header class="relative z-10 pt-4 pb-2 text-center select-none shrink-0">
+      <span class="inline-block text-emerald-800/85 text-2xl sm:text-3xl lg:text-4xl font-['Amiri'] font-bold leading-normal tracking-wide px-4">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+      </span>
+    </header>
+
+    <!-- 2. HERO MAIN CONTENT (Kerapatan konten & jarak elemen seimbang) -->
+    <div class="relative z-10 w-full max-w-xl text-center space-y-5 my-auto py-4">
+      
+      <!-- Logo POSPQ & Badge Jawa Barat -->
+      <div class="flex flex-col items-center space-y-3">
+        <!-- Logo Container -->
+        <div class="relative group">
+          <div class="absolute -inset-1.5 bg-gradient-to-r from-emerald-500 via-teal-400 to-amber-400 rounded-3xl blur-md opacity-35 group-hover:opacity-60 transition duration-500"></div>
+          <div class="relative inline-flex items-center justify-center w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white p-3 shadow-lg shadow-emerald-900/10 border border-emerald-100/80">
+            <img 
+              src="https://lh3.googleusercontent.com/d/1PTOYgakkz20tL6LP3JjZIClznkRjfFNh" 
+              alt="Logo POSPQ JABAR" 
+              class="w-full h-full object-contain rounded-2xl transform group-hover:scale-105 transition duration-300"
+              onerror="this.src='https://drive.google.com/uc?export=view&id=1PTOYgakkz20tL6LP3JjZIClznkRjfFNh'"
+            >
+          </div>
+        </div>
+        
+        <!-- Badge Badge Daerah -->
+        <div>
+          <span class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full text-xs font-bold tracking-widest text-emerald-900 bg-emerald-100/90 border border-emerald-300/80 uppercase shadow-sm">
+            <i class="fa-solid fa-star text-amber-500 text-[9px]"></i>
+            <span>Provinsi Jawa Barat</span>
+            <i class="fa-solid fa-star text-amber-500 text-[9px]"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Judul & Subtitle -->
+      <div class="space-y-2 max-w-lg mx-auto px-2">
+        <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          Selamat Datang di <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-amber-600">
+            POSPQ JABAR 2026
+          </span>
+        </h1>
+        
+        <p class="text-sm sm:text-base text-slate-700 font-semibold max-w-md mx-auto leading-normal">
+          Pekan Olahraga dan Seni Santri Pendidikan Al-Quran
+        </p>
+
+        <p class="text-xs text-slate-500 max-w-xs sm:max-w-sm mx-auto leading-relaxed">
+          Sistem Informasi Pendaftaran & Penilaian Lomba LPQ Jawa Barat
+        </p>
+      </div>
+
+      <!-- Tombol Akses Login -->
+      <div class="pt-2">
+        <button onclick="openLoginModal()" class="w-full sm:w-auto min-w-[220px] px-7 py-3.5 bg-gradient-to-r from-emerald-600 to-teal-700 hover:from-emerald-700 hover:to-teal-800 text-white font-bold text-sm sm:text-base rounded-2xl shadow-lg shadow-emerald-700/20 transition duration-300 transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center space-x-2.5 mx-auto border border-emerald-500/30 group">
+          <i class="fa-solid fa-right-to-bracket text-amber-300 group-hover:translate-x-1 transition-transform"></i>
+          <span>Masuk ke Sistem</span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- 3. FOOTER (Jarak aman di bagian paling bawah) -->
+    <footer class="relative z-10 text-xs font-medium text-slate-400 py-3 text-center shrink-0">
+      &copy; 2026 POSPQ Jawa Barat. All rights reserved.
+    </footer>
+
+  </main>
+
+  <!-- LOGIN MODAL (Disembunyikan dengan class 'hidden') -->
+  <div id="login-modal" class="hidden fixed inset-0 z-50 items-center justify-center bg-slate-900/80 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-md p-6 sm:p-8 space-y-6 relative">
+      
+      <!-- Tombol Tutup / Kembali -->
+      <button onclick="closeLoginModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 transition p-2" title="Tutup">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <div class="text-center space-y-2">
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 mb-2">
+          <i class="fa-solid fa-mosque text-2xl"></i>
+        </div>
+        <h2 class="text-2xl font-black text-slate-800 tracking-tight">POSPQ JABAR 2026</h2>
+        <p class="text-xs text-slate-500 font-medium">Sistem Informasi Pendaftaran & Penilaian Lomba LPQ</p>
+      </div>
+
+      <form id="formLogin" onsubmit="return handleLogin(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Username / Kode Akses</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
+              <i class="fa-solid fa-user text-sm"></i>
+            </span>
+            <input type="text" id="loginUsername" required class="w-full pl-9 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-800 focus:bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition" placeholder="Masukkan username">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Password</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-0 flex items-center pl-3 text-slate-400">
+              <i class="fa-solid fa-lock text-sm"></i>
+            </span>
+            <input type="password" id="loginPassword" required class="w-full pl-9 pr-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-800 focus:bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition" placeholder="Masukkan password">
+          </div>
+        </div>
+
+        <button type="submit" id="btnLoginSubmit" class="w-full py-3 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl shadow-lg shadow-emerald-600/30 transition duration-200 flex items-center justify-center space-x-2">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span>Masuk ke Sistem</span>
+        </button>
+
+        <button type="button" onclick="closeLoginModal()" class="w-full text-center text-xs font-semibold text-slate-500 hover:text-emerald-600 pt-2 transition">
+          ← Kembali ke Halaman Utama
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAIN APP CONTAINER -->
+  <div id="app-interface" class="hidden min-h-screen w-full bg-slate-100 text-slate-800">
+    <!-- NAVBAR -->
+    <header class="bg-slate-900 text-white sticky top-0 z-40 shadow-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center space-x-3">
+            <i class="fa-solid fa-kaaba text-emerald-400 text-xl"></i>
+            <span class="font-bold text-base tracking-wide text-white">POSPQ JABAR 2026</span>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden md:flex space-x-1">
+            <button id="menu-dashboard" onclick="switchTab('dashboard')" class="px-3 py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition">Dashboard</button>
+            <button id="menu-peserta" onclick="switchTab('peserta')" class="px-3 py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition">Pendaftaran Santri</button>
+            <button id="menu-nomor-tampil" onclick="switchTab('nomor-tampil')" class="px-3 py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition">Nomor Tampil</button>
+            <button id="menu-penilaian" onclick="switchTab('penilaian')" class="px-3 py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition">Penilaian Dewan Hakim</button>
+            <button id="menu-juara" onclick="switchTab('juara')" class="px-3 py-2 rounded-lg text-xs font-semibold hover:bg-slate-800 transition">Rekap & SK Juara</button>
+          </nav>
+
+          <!-- User Info & Logout -->
+          <div class="flex items-center space-x-4">
+            <div class="text-right hidden sm:block">
+              <div id="user-display-name" class="text-xs font-bold text-emerald-400">Pengguna</div>
+              <div id="user-display-role" class="text-[10px] text-slate-400">Role</div>
+            </div>
+            <button onclick="handleLogout()" class="p-2 text-slate-300 hover:text-white hover:bg-slate-800 rounded-lg transition" title="Keluar">
+              <i class="fa-solid fa-right-from-bracket text-sm"></i>
+            </button>
+            <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-slate-300 hover:text-white">
+              <i id="burger-icon" class="fa-solid fa-bars text-lg"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-slate-900 px-4 pt-2 pb-4 space-y-1">
+        <button id="mobile-menu-dashboard" onclick="handleMobileNav('dashboard')" class="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-800">Dashboard</button>
+        <button id="mobile-menu-peserta" onclick="handleMobileNav('peserta')" class="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-800">Pendaftaran Santri</button>
+        <button id="mobile-menu-nomor-tampil" onclick="handleMobileNav('nomor-tampil')" class="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-800">Nomor Tampil</button>
+        <button id="mobile-menu-penilaian" onclick="handleMobileNav('penilaian')" class="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-800">Penilaian Dewan Hakim</button>
+        <button id="mobile-menu-juara" onclick="handleMobileNav('juara')" class="block w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-slate-800">Rekap & SK Juara</button>
+      </div>
+    </header>
+
+    <!-- CONTENT BODY -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8 space-y-6">
+      
+      <!-- PAGE TITLE HEADER -->
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-slate-200">
+        <div>
+          <h1 id="page-title" class="text-xl sm:text-2xl font-black text-slate-800 tracking-tight">DASHBOARD</h1>
+          <p class="text-xs text-slate-500 font-medium">Sistem Informasi Pembinaan & Operasional Lomba Al-Qur'an (POSPQ)</p>
+        </div>
+      </div>
+
+      <!-- TAB: DASHBOARD -->
+      <div id="tab-dashboard" class="space-y-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Kab/Kota Terdaftar</div>
+            <div id="valStatKabKota" class="text-2xl font-black text-emerald-600 mt-1">0</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Total Santri / Peserta</div>
+            <div id="valStatPeserta" class="text-2xl font-black text-blue-600 mt-1">0</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Cabang Lomba</div>
+            <div id="valStatCabang" class="text-2xl font-black text-amber-600 mt-1">0</div>
+          </div>
+          <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+            <div class="text-xs font-semibold text-slate-500 uppercase">Nomor Tampil Terbit</div>
+            <div id="valStatJuara" class="text-2xl font-black text-purple-600 mt-1">0</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Hasil Penilaian Per Cabang</h3>
+            <select id="filterDashboardKodeCabang" onchange="loadHasilNilaiCabang()" class="p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500 bg-white">
+              <option value="">-- Semua Cabang Lomba --</option>
+            </select>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 uppercase font-semibold border-b border-slate-200">
+                  <th class="p-3 text-center">Peringkat</th>
+                  <th class="p-3">Cabang Lomba</th>
+                  <th class="p-3">No. Tampil</th>
+                  <th class="p-3">No. Peserta</th>
+                  <th class="p-3">Kabupaten / Kota</th>
+                  <th class="p-3 text-right">Total Nilai</th>
+                </tr>
+              </thead>
+              <tbody id="tbodyHasilCabang">
+                <tr><td colspan="6" class="text-center p-4 text-slate-400">Silakan pilih cabang lomba...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: PESERTA -->
+      <div id="tab-peserta" class="hidden space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+          <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide border-b pb-2">Formulir Pendaftaran Peserta</h3>
+          <form id="formRegistrasi" onsubmit="return handleRegistrasi(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Kabupaten / Kota</label>
+                <input type="text" id="kabupatenKota" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Nama LPQ / TPQ</label>
+                <input type="text" id="namaLPQ" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">No. Izin Operasional</label>
+                <input type="text" id="noIzinOperasional" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Email Kontingen</label>
+                <input type="email" id="emailKontingen" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-200">
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Jenis Lomba</label>
+                <select id="selectJenisLomba" onchange="onJenisLombaChange()" class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="">-- Pilih Jenis --</option>
+                  <option value="Perorangan">Perorangan</option>
+                  <option value="Beregu">Beregu</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Kategori LPQ</label>
+                <select id="selectKategori" onchange="onKategoriChange()" disabled class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="">-- Pilih Kategori --</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Cabang Lomba</label>
+                <select id="selectCabangLomba" onchange="onCabangChange()" disabled class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="">-- Pilih Cabang --</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="dynamicContainerPeserta" class="space-y-4"></div>
+
+            <div class="flex justify-end pt-2">
+              <button type="submit" id="btnSubmitForm" class="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg text-xs shadow transition flex items-center">
+                <i class="fa-solid fa-paper-plane mr-2"></i>Daftarkan Peserta
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- TABEL DATA PESERTA DAERAH -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b pb-3">
+            <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Data Peserta Terdaftar (<span id="labelDaerahPeserta">ALL</span>)</h3>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="filterKabupatenKota" onchange="onKabupatenFilterChange()" class="p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500 bg-white">
+                <option value="">-- Semua Kabupaten/Kota --</option>
+              </select>
+              <select id="filterCabangLomba" onchange="applyPesertaFilter()" class="p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500 bg-white">
+                <option value="">-- Semua Cabang Lomba --</option>
+              </select>
+              <button onclick="resetPesertaFilter()" class="px-3 py-2 bg-slate-200 hover:bg-slate-300 text-slate-700 font-semibold rounded-lg text-xs transition">Reset</button>
+            </div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 uppercase font-semibold border-b border-slate-200">
+                  <th class="p-3 text-center">No</th>
+                  <th class="p-3">No. Peserta</th>
+                  <th class="p-3">Nama Peserta</th>
+                  <th class="p-3">JK</th>
+                  <th class="p-3">Tgl Lahir (Usia)</th>
+                  <th class="p-3">LPQ</th>
+                  <th class="p-3">Cabang</th>
+                  <th class="p-3 text-center">Status</th>
+                  <th class="p-3 text-center">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="table-peserta-daerah-body">
+                <tr><td colspan="9" class="text-center p-4 text-slate-400">Memuat data peserta...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: NOMOR TAMPIL & QR -->
+      <div id="tab-nomor-tampil" class="hidden space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b pb-3">
+            <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Pengacakan & Menerbitkan Nomor Tampil</h3>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="selectCabangGenerate" onchange="loadTableNomorTampil()" class="p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500 bg-white">
+                <option value="ALL">-- Semua Cabang Lomba --</option>
+              </select>
+              <button onclick="handleGenerateNomor()" class="px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg text-xs shadow transition">
+                <i class="fa-solid fa-shuffle mr-1"></i> Acak & Generate
+              </button>
+              <button onclick="cetakKartuPeserta()" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg text-xs shadow transition">
+                <i class="fa-solid fa-id-card mr-1"></i> Cetak Kartu QR
+              </button>
+            </div>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 uppercase font-semibold border-b border-slate-200">
+                  <th class="p-3 text-center">Urutan</th>
+                  <th class="p-3">Kode Cabang</th>
+                  <th class="p-3">No Peserta</th>
+                  <th class="p-3">Nama Santri</th>
+                  <th class="p-3">Kabupaten / Kota</th>
+                  <th class="p-3">No. Tampil</th>
+                  <th class="p-3 text-center">QR Code</th>
+                </tr>
+              </thead>
+              <tbody id="table-nomor-tampil-body">
+                <tr><td colspan="7" class="text-center p-4 text-slate-400">Silakan pilih cabang lomba.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: PENILAIAN DEWAN HAKIM -->
+      <div id="tab-penilaian" class="hidden space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+          <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide border-b pb-3">Formulir Input Nilai Juri</h3>
+          <form id="formPenilaian" onsubmit="return handleSimpanNilai(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Dewan Hakim / Juri</label>
+                <input type="text" id="penilaianNamaJuri" readonly class="w-full p-2 bg-slate-100 border border-slate-300 rounded-lg text-xs font-bold text-slate-700">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Cabang Lomba</label>
+                <select id="penilaianKodeCabang" onchange="onPenilaianCabangChange()" class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="">-- Pilih Cabang --</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-600 mb-1">Nomor Tampil Peserta</label>
+                <select id="penilaianNomorTampil" onchange="onPenilaianNomorChange()" disabled class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="">-- Pilih Nomor Tampil --</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="wrapperAspekPenilaian" class="hidden space-y-4 bg-slate-50 p-4 rounded-xl border border-slate-200">
+              <h4 class="text-xs font-bold text-emerald-800 uppercase">Input Nilai Per Aspek</h4>
+              <div id="containerAspekPenilaian" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+              <div class="flex items-center justify-between pt-3 border-t border-slate-200">
+                <div class="text-sm font-bold text-slate-700">TOTAL NILAI: <span id="displayTotalNilai" class="text-xl font-black text-emerald-600 ml-2">0.00</span></div>
+                <button type="submit" class="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg text-xs shadow transition">
+                  <i class="fa-solid fa-floppy-disk mr-1"></i> Simpan Nilai
+                </button>
+              </div>
+            </div>
+            
+            <div class="pt-2">
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Catatan Dewan Hakim (Opsional)</label>
+              <textarea id="penilaianCatatan" rows="2" class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Tambahkan catatan khusus..."></textarea>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- TAB: JUARA & SK -->
+      <div id="tab-juara" class="hidden space-y-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+          <div class="flex items-center justify-between border-b pb-3">
+            <h3 class="text-sm font-bold text-slate-800 uppercase tracking-wide">Cetak Dokumen Resmi & SK Juara</h3>
+            <div class="flex gap-2">
+              <button onclick="cetakBeritaAcara()" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-lg text-xs shadow transition">
+                <i class="fa-solid fa-file-pdf mr-1"></i> Cetak Berita Acara
+              </button>
+              <button onclick="cetakSKJuara()" class="px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white font-bold rounded-lg text-xs shadow transition">
+                <i class="fa-solid fa-award mr-1"></i> Cetak SK Juara Umum
+              </button>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500">Klik tombol di atas untuk membuka & mencetak Berita Acara Dewan Hakim per Cabang atau Keputusan SK Juara Umum POSPQ JABAR 2026.</p>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- MODAL EDIT PESERTA -->
+  <div id="modal-edit-peserta" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-slate-900/80 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-xl p-6 space-y-4">
+      <div class="flex justify-between items-center border-b pb-2">
+        <h3 class="text-sm font-bold text-slate-800 uppercase">Edit Data Peserta</h3>
+        <button onclick="closeEditModal()" class="text-slate-400 hover:text-slate-600"><i class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <form id="formEditPeserta" onsubmit="return handleSaveEditPeserta(event)" class="space-y-3">
+        <input type="hidden" id="editIdPeserta">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 mb-1">Nama Peserta</label>
+          <input type="text" id="editNamaPeserta" required class="w-full p-2 border rounded text-xs">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Jenis Kelamin</label>
+            <select id="editJenisKelamin" class="w-full p-2 border rounded text-xs">
+              <option value="Laki-laki">Laki-laki</option>
+              <option value="Perempuan">Perempuan</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Tanggal Lahir</label>
+            <input type="date" id="editTanggalLahir" required class="w-full p-2 border rounded text-xs">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Kategori</label>
+            <input type="text" id="editKategori" required class="w-full p-2 border rounded text-xs">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Cabang Lomba</label>
+            <input type="text" id="editCabangLomba" required class="w-full p-2 border rounded text-xs">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Nama LPQ</label>
+            <input type="text" id="editNamaLPQ" required class="w-full p-2 border rounded text-xs">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">No. Izin Operasional</label>
+            <input type="text" id="editNoIzinOperasional" required class="w-full p-2 border rounded text-xs">
+          </div>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeEditModal()" class="px-4 py-2 bg-slate-200 text-slate-700 rounded text-xs font-bold">Batal</button>
+          <button type="submit" class="px-4 py-2 bg-emerald-600 text-white rounded text-xs font-bold">Simpan Perubahan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    var currentUser = null;
+    var cachePesertaDaerah = [];
+    var listCabangGlobal = [];
+
+    var ROLE_PERMISSIONS = {
+      'Admin Provinsi': ['dashboard', 'peserta', 'nomor-tampil', 'penilaian', 'juara'],
+      'Admin Kabupaten/Kota': ['peserta'],
+      'Dewan Hakim': ['dashboard', 'penilaian']
+    };
+
+    var masterCabangMap = {
+      "Perorangan": {
+        "PAUDQu/TKQ": [
+          { kode: "TKQ-DH", nama: "Doa Harian" },
+          { kode: "TKQ-AI", nama: "Adzan dan Iqamah" },
+          { kode: "TKQ-KC", nama: "Kolase dari Clay" }
+        ],
+        "TPQ": [
+          { kode: "TPQ-THF", nama: "Tahfidz Juz Amma" },
+          { kode: "TPQ-TK", nama: "Tahsinul Kitabah" },
+          { kode: "TPQ-CAI", nama: "Ceramah Agama Islam" },
+          { kode: "TPQ-SPR", nama: "Lari Sprint" }
+        ]
+      },
+      "Beregu": {
+        "PAUDQu/TKQ": [
+          { kode: "TKQ-GTI", nama: "Gerak Tari Islami" },
+          { kode: "TKQ-SS", nama: "Senam Santri" }
+        ],
+        "TPQ": [
+          { kode: "TPQ-PTA", nama: "Puitisasi Terjemah Al-Qur'an" },
+          { kode: "TPQ-PSB", nama: "Peragaan Sholat Berjamaah" }
+        ]
+      }
+    };
+
+    // Fungsi Kontrol Tampilan Halaman Depan
+    function showWelcomePage() {
+      var welcomeEl = document.getElementById('welcome-page');
+      var appEl = document.getElementById('app-interface');
+      
+      if (welcomeEl) welcomeEl.classList.remove('hidden');
+      if (appEl) appEl.classList.add('hidden');
+      
+      closeLoginModal();
+    }
+
+    function openLoginModal() {
+      const modal = document.getElementById('login-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    // Fungsi Menutup Modal Login
+    function closeLoginModal() {
+      const modal = document.getElementById('login-modal');
+      modal.classList.remove('flex');
+      modal.classList.add('hidden');
+    }
+
+    // Panggil fungsi ini saat pengguna menekan tombol LOGOUT dari Dashboard
+    function triggerLogout() {
+      document.getElementById('formLogin').reset();
+      closeLoginModal();
+    }
+
+    // Pendaftaran handler login langsung ke window scope
+    function handleLogin(e) {
+      if (e && e.preventDefault) e.preventDefault();
+      var u = document.getElementById('loginUsername').value;
+      var p = document.getElementById('loginPassword').value;
+      var btnSubmit = document.getElementById('btnLoginSubmit');
+
+      // Simpan elemen HTML asli tombol
+      var originalBtnHtml = btnSubmit.innerHTML;
+      
+      // Aktifkan indikator loading
+      btnSubmit.disabled = true;
+      btnSubmit.classList.add('opacity-75', 'cursor-not-allowed');
+      btnSubmit.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i><span>Memverifikasi...</span>';
+
+      function resetLoginButton() {
+        btnSubmit.disabled = false;
+        btnSubmit.classList.remove('opacity-75', 'cursor-not-allowed');
+        btnSubmit.innerHTML = originalBtnHtml;
+      }
+
+      showToast('Verifikasi akun...', 'info');
+
+      if (typeof google !== 'undefined' && google.script && google.script.run) {
+        google.script.run
+          .withSuccessHandler(function(res) {
+            resetLoginButton();
+            if (res && res.success) {
+              currentUser = res.user;
+              sessionStorage.setItem('pospq_user', JSON.stringify(currentUser));
+              showToast('Selamat datang, ' + currentUser.nama + '!', 'success');
+              initSession();
+            } else {
+              showToast(res ? res.message : 'Login gagal, periksa username & password.', 'error');
+            }
+          })
+          .withFailureHandler(function(err) {
+            resetLoginButton();
+            showToast('Terjadi kesalahan sistem: ' + (err ? err.message : 'Error'), 'error');
+          })
+          .apiLogin(u, p);
+      } else {
+        resetLoginButton();
+        showToast('Mode Simulasi: google.script.run tidak terhubung', 'warning');
+      }
+      return false;
+    }
+    window.handleLogin = handleLogin;
+
+    window.onload = function() {
+      var savedUser = sessionStorage.getItem('pospq_user');
+      if (savedUser) {
+        try {
+          currentUser = JSON.parse(savedUser);
+          initSession();
+        } catch(e) {
+          sessionStorage.removeItem('pospq_user');
+          showWelcomePage();
+        }
+      } else {
+        showWelcomePage();
+      }
+    };
+
+    window.addEventListener('pageshow', function(event) {
+      var savedUser = sessionStorage.getItem('pospq_user');
+      if (!savedUser) {
+        showWelcomePage();
+      }
+    });
+
+    window.addEventListener('popstate', function(event) {
+      var savedUser = sessionStorage.getItem('pospq_user');
+      if (!savedUser) {
+        showWelcomePage();
+      }
+    });
+
+    function showToast(message, type) {
+      type = type || 'success';
+      var container = document.getElementById('toast-container');
+      if (!container) {
+        container = document.createElement('div');
+        container.id = 'toast-container';
+        container.className = 'fixed top-5 right-5 z-[9999] pointer-events-none space-y-2';
+        document.body.appendChild(container);
+      }
+
+      var toast = document.createElement('div');
+      var colors = {
+        success: 'bg-emerald-600 text-white',
+        error: 'bg-red-600 text-white',
+        warning: 'bg-amber-600 text-white',
+        info: 'bg-blue-600 text-white'
+      };
+      var icons = {
+        success: 'fa-circle-check',
+        error: 'fa-circle-xmark',
+        warning: 'fa-triangle-exclamation',
+        info: 'fa-circle-info'
+      };
+
+      toast.className = 'pointer-events-auto flex items-center space-x-3 px-5 py-3 rounded-xl shadow-2xl transition-all duration-300 transform translate-y-0 opacity-100 ' + (colors[type] || colors.info);
+      toast.innerHTML = '<i class="fa-solid ' + (icons[type] || icons.info) + ' text-lg"></i><span class="text-sm font-semibold">' + message + '</span>';
+
+      container.appendChild(toast);
+
+      setTimeout(function() {
+        toast.classList.add('opacity-0', 'translate-x-full');
+        setTimeout(function() { toast.remove(); }, 300);
+      }, 4000);
+    }
+
+    function toggleMobileMenu() {
+      var mobileMenu = document.getElementById('mobile-menu');
+      var burgerIcon = document.getElementById('burger-icon');
+
+      if (mobileMenu.classList.contains('hidden')) {
+        mobileMenu.classList.remove('hidden');
+        burgerIcon.classList.remove('fa-bars');
+        burgerIcon.classList.add('fa-xmark');
+      } else {
+        mobileMenu.classList.add('hidden');
+        burgerIcon.classList.remove('fa-xmark');
+        burgerIcon.classList.add('fa-bars');
+      }
+    }
+
+    function handleMobileNav(tabName) {
+      switchTab(tabName);
+      toggleMobileMenu();
+    }
+
+    function handleLogout() {
+      sessionStorage.removeItem('pospq_user');
+      currentUser = null;
+      var formLogin = document.getElementById('formLogin');
+      if (formLogin) formLogin.reset();
+      
+      showWelcomePage();
+    }
+
+    function applyRoleAccess(role) {
+      var allowedMenus = ROLE_PERMISSIONS[role] || [];
+      var allMenus = ['dashboard', 'peserta', 'nomor-tampil', 'penilaian', 'juara'];
+
+      allMenus.forEach(function(menuKey) {
+        var desktopEl = document.getElementById('menu-' + menuKey);
+        var mobileEl = document.getElementById('mobile-menu-' + menuKey);
+        var isVisible = allowedMenus.indexOf(menuKey) !== -1;
+
+        if (desktopEl) desktopEl.classList.toggle('hidden', !isVisible);
+        if (mobileEl) mobileEl.classList.toggle('hidden', !isVisible);
+      });
+    }
+
+    function initSession() {
+      // Sembunyikan Welcome Page & Login Modal, Tampilkan App Interface
+      var welcomeEl = document.getElementById('welcome-page');
+      var appEl = document.getElementById('app-interface');
+      var modalEl = document.getElementById('login-modal');
+
+      if (welcomeEl) welcomeEl.classList.add('hidden');
+      if (modalEl) modalEl.classList.add('hidden');
+      if (appEl) appEl.classList.remove('hidden');
+
+      // Set Data Pengguna
+      var nameEl = document.getElementById('user-display-name');
+      var roleEl = document.getElementById('user-display-role');
+      if (nameEl) nameEl.innerText = currentUser.nama;
+      if (roleEl) roleEl.innerText = currentUser.role;
+
+      populateCabangGenerateDropdown();
+      applyRoleAccess(currentUser.role);
+
+      if (currentUser.role === 'Admin Kabupaten/Kota') {
+        var kabInput = document.getElementById('kabupatenKota');
+        if (kabInput) {
+          kabInput.value = currentUser.daerah;
+          kabInput.readOnly = true;
+          kabInput.classList.add('bg-slate-100', 'font-bold');
+        }
+        switchTab('peserta');
+      } else if (currentUser.role === 'Dewan Hakim') {
+        var selectCabang = document.getElementById('penilaianKodeCabang');
+        if (selectCabang) {
+          selectCabang.value = currentUser.kodeCabang;
+          selectCabang.disabled = true;
+        }
+        var juriInput = document.getElementById('penilaianNamaJuri');
+        if (juriInput) {
+          juriInput.value = (currentUser.idJuri || '-') + ' (' + currentUser.nama + ')';
+        }
+        onPenilaianCabangChange();
+        switchTab('dashboard');
+      } else {
+        switchTab('dashboard');
+      }
+
+      loadDashboardData();
+    }
+
+    function switchTab(tabName) {
+      var userRole = currentUser ? currentUser.role : null;
+      var allowedMenus = (userRole && ROLE_PERMISSIONS[userRole]) ? ROLE_PERMISSIONS[userRole] : [];
+      if (currentUser && allowedMenus.indexOf(tabName) === -1) {
+        return;
+      }
+
+      ['dashboard', 'peserta', 'nomor-tampil', 'penilaian', 'juara'].forEach(function(t) {
+        var el = document.getElementById('tab-' + t);
+        if (el) el.classList.add('hidden');
+      });
+
+      var activeTab = document.getElementById('tab-' + tabName);
+      if (activeTab) activeTab.classList.remove('hidden');
+
+      var pageTitleEl = document.getElementById('page-title');
+      if (pageTitleEl) {
+        pageTitleEl.innerText = tabName.replace('-', ' ').toUpperCase();
+      }
+
+      if (tabName === 'nomor-tampil') {
+        loadTableNomorTampil();
+      } else if (tabName === 'peserta') {
+        loadTablePesertaDaerah();
+      } else if (tabName === 'dashboard') {
+        loadHasilNilaiCabang();
+      }
+    }
+
+    function loadDashboardData() {
+      if (!currentUser || typeof google === 'undefined' || !google.script) return;
+
+      google.script.run.withSuccessHandler(function(res) {
+        if (res && res.success && res.data) {
+          document.getElementById('valStatKabKota').innerText = res.data.kabKota || 0;
+          document.getElementById('valStatPeserta').innerText = res.data.peserta || 0;
+          document.getElementById('valStatCabang').innerText = res.data.cabang || 0;
+          document.getElementById('valStatJuara').innerText = res.data.juara || 0;
+        }
+      }).apiGetDashboardStats(currentUser);
+
+      loadHasilNilaiCabang();
+    }
+
+    function getSafeVal(key, form) {
+      var elById = document.getElementById(key);
+      if (elById && elById.value !== undefined) return elById.value;
+      if (form && form[key] && form[key].value !== undefined) return form[key].value;
+      var elByName = document.querySelector('[name="' + key + '"]');
+      if (elByName && elByName.value !== undefined) return elByName.value;
+      return '';
+    }
+
+    function onJenisLombaChange() {
+      var jenis = getSafeVal('selectJenisLomba');
+      var selectKategori = document.getElementById('selectKategori');
+      var selectCabang = document.getElementById('selectCabangLomba');
+
+      if (selectKategori) {
+        selectKategori.innerHTML = '<option value="">-- Pilih Kategori --</option>';
+        selectKategori.disabled = !jenis;
+        if (jenis && masterCabangMap[jenis]) {
+          Object.keys(masterCabangMap[jenis]).forEach(function(kat) {
+            selectKategori.innerHTML += '<option value="' + kat + '">' + kat + '</option>';
+          });
+        }
+      }
+
+      if (selectCabang) {
+        selectCabang.innerHTML = '<option value="">-- Pilih Cabang --</option>';
+        selectCabang.disabled = true;
+      }
+
+      renderDynamicPesertaInputs();
+    }
+
+    function onKategoriChange() {
+      var jenis = getSafeVal('selectJenisLomba');
+      var kat = getSafeVal('selectKategori');
+      var selectCabang = document.getElementById('selectCabangLomba');
+
+      if (selectCabang) {
+        selectCabang.innerHTML = '<option value="">-- Pilih Cabang --</option>';
+        if (jenis && kat && masterCabangMap[jenis] && masterCabangMap[jenis][kat]) {
+          selectCabang.disabled = false;
+          masterCabangMap[jenis][kat].forEach(function(cab) {
+            selectCabang.innerHTML += '<option value="' + cab.kode + '">' + cab.kode + ' - ' + cab.nama + '</option>';
+          });
+        } else {
+          selectCabang.disabled = true;
+        }
+      }
+
+      renderDynamicPesertaInputs();
+    }
+
+    function onCabangChange() {
+      renderDynamicPesertaInputs();
+    }
+
+    function renderDynamicPesertaInputs() {
+      var jenis = getSafeVal('selectJenisLomba');
+      var kat = getSafeVal('selectKategori');
+      var cabang = getSafeVal('selectCabangLomba');
+      var container = document.getElementById('dynamicContainerPeserta');
+
+      if (!container) return;
+      container.innerHTML = '';
+
+      if (!jenis || !kat || !cabang) {
+        container.innerHTML = '<div class="p-4 bg-slate-50 border border-dashed border-slate-300 rounded-xl text-center text-slate-400 text-xs">Silakan pilih <b>Jenis Lomba</b>, <b>Kategori</b>, dan <b>Cabang Lomba</b> terlebih dahulu untuk mengisi identitas dan unggah berkas santri.</div>';
+        return;
+      }
+
+      var isBeregu = (jenis === 'Beregu');
+      var count = isBeregu ? 5 : 1;
+
+      if (isBeregu) {
+        container.innerHTML += '<div class="p-3 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg text-xs font-medium mb-2"><i class="fa-solid fa-circle-info mr-1 text-amber-600"></i><b>Ketentuan Cabang Beregu:</b> Pendaftaran regu diisi <b>5 Anggota Santri</b> (beserta Berkas Foto & Akta/KK per santri) dan diproses menjadi <b>1 Nomor Peserta Tunggal</b> per Kabupaten/Kota.</div>';
+      }
+
+      for (var i = 1; i <= count; i++) {
+        var title = isBeregu ? ('Identitas & Berkas Anggota Regu Ke-' + i) : 'Identitas & Berkas Santri / Peserta';
+        container.innerHTML += '<div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">' +
+          '<h5 class="text-xs font-bold text-emerald-700 uppercase tracking-wider flex items-center"><i class="fa-solid fa-user-graduate mr-2"></i>' + title + '</h5>' +
+          '<div class="grid grid-cols-1 md:grid-cols-3 gap-3">' +
+            '<div><label class="block text-xs font-semibold text-slate-600 mb-1">Nama Lengkap Santri ' + (isBeregu ? i : '') + '</label><input type="text" id="namaPeserta_' + i + '" name="namaPeserta_' + i + '" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500"></div>' +
+            '<div><label class="block text-xs font-semibold text-slate-600 mb-1">Jenis Kelamin</label><select id="jenisKelamin_' + i + '" name="jenisKelamin_' + i + '" class="w-full p-2 bg-white border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500"><option value="Laki-laki">Laki-laki</option><option value="Perempuan">Perempuan</option></select></div>' +
+            '<div><label class="block text-xs font-semibold text-slate-600 mb-1">Tanggal Lahir</label><input type="date" id="tanggalLahir_' + i + '" name="tanggalLahir_' + i + '" required class="w-full p-2 border border-slate-300 rounded-lg text-xs outline-none focus:ring-2 focus:ring-emerald-500"></div>' +
+          '</div>' +
+          '<div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2 border-t border-slate-200">' +
+            '<div><label class="block text-xs font-semibold text-slate-600 mb-1">Foto Santri ' + (isBeregu ? i : '') + ' (PNG/JPG)</label><input type="file" id="inputFoto_' + i + '" name="inputFoto_' + i + '" accept="image/*" class="w-full text-xs text-slate-500 file:mr-2 file:py-1 file:px-3 file:rounded-md file:border-0 file:bg-emerald-50 file:text-emerald-700"></div>' +
+            '<div><label class="block text-xs font-semibold text-slate-600 mb-1">Akta / KK Santri ' + (isBeregu ? i : '') + ' (PDF/Gambar)</label><input type="file" id="inputAkta_' + i + '" name="inputAkta_' + i + '" accept="image/*,application/pdf" class="w-full text-xs text-slate-500 file:mr-2 file:py-1 file:px-3 file:rounded-md file:border-0 file:bg-emerald-50 file:text-emerald-700"></div>' +
+          '</div>' +
+        '</div>';
+      }
+    }
+
+    function fileToBase64(fileInputId) {
+      return new Promise(function(resolve) {
+        var el = document.getElementById(fileInputId);
+        if (!el || !el.files || el.files.length === 0) {
+          resolve(null);
+          return;
+        }
+        var file = el.files[0];
+        if (!file) {
+          resolve(null);
+          return;
+        }
+
+        var reader = new FileReader();
+        reader.onload = function() {
+          var result = reader.result || '';
+          resolve({
+            fileName: file.name || 'berkas',
+            mimeType: file.type || 'application/octet-stream',
+            base64: result.indexOf(',') !== -1 ? result.split(',')[1] : ''
+          });
+        };
+        reader.onerror = function() { resolve(null); };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleRegistrasi(event) {
+      if (event && event.preventDefault) event.preventDefault();
+      var form = document.getElementById('formRegistrasi');
+      var btnSubmit = document.getElementById('btnSubmitForm');
+
+      showToast('Membaca berkas & memproses pendaftaran...', 'info');
+
+      if (btnSubmit) {
+        btnSubmit.disabled = true;
+        btnSubmit.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i>Membaca Berkas & Memproses...';
+      }
+
+      try {
+        var jenis = getSafeVal('selectJenisLomba', form);
+        var kategori = getSafeVal('selectKategori', form);
+        var cabang = getSafeVal('selectCabangLomba', form);
+
+        if (!jenis || !kategori || !cabang) {
+          showToast("Harap lengkapi pilihan Jenis Lomba, Kategori, dan Cabang Lomba!", 'warning');
+          resetBtnState(btnSubmit);
+          return false;
+        }
+
+        var count = (jenis === 'Beregu') ? 5 : 1;
+        var anggotaList = [];
+        
+        for (var i = 1; i <= count; i++) {
+          var nama = getSafeVal('namaPeserta_' + i, form);
+          var jk = getSafeVal('jenisKelamin_' + i, form);
+          var tgl = getSafeVal('tanggalLahir_' + i, form);
+          
+          var fotoData = await fileToBase64('inputFoto_' + i);
+          var aktaData = await fileToBase64('inputAkta_' + i);
+
+          anggotaList.push({
+            namaPeserta: nama,
+            jenisKelamin: jk || 'Laki-laki',
+            tanggalLahir: tgl,
+            fotoData: fotoData,
+            aktaData: aktaData
+          });
+        }
+
+        var payload = {
+          kabupatenKota: getSafeVal('kabupatenKota', form),
+          namaLPQ: getSafeVal('namaLPQ', form),
+          noIzinOperasional: getSafeVal('noIzinOperasional', form),
+          emailKontingen: getSafeVal('emailKontingen', form),
+          jenisLomba: jenis,
+          kategori: kategori,
+          kodeCabang: cabang,
+          cabangLomba: cabang,
+          anggota: anggotaList
+        };
+
+        if (typeof google !== 'undefined' && google.script && google.script.run) {
+          google.script.run
+            .withSuccessHandler(function(res) {
+              if (res && res.success) {
+                showToast('Pendaftaran Berhasil! No Peserta: ' + res.noPeserta, 'success');
+                form.reset();
+                onJenisLombaChange();
+                if (currentUser && currentUser.role === 'Admin Kabupaten/Kota') {
+                  var kabInput = document.getElementById('kabupatenKota');
+                  if (kabInput) kabInput.value = currentUser.daerah;
+                }
+                loadTablePesertaDaerah();
+                loadDashboardData();
+              } else {
+                showToast('Gagal: ' + (res ? res.message : 'Terjadi kesalahan pada server'), 'error');
+              }
+              resetBtnState(btnSubmit);
+            })
+            .withFailureHandler(function(err) {
+              showToast('Gagal Pendaftaran: ' + (err ? err.message : 'Error'), 'error');
+              resetBtnState(btnSubmit);
+            }).apiSubmitPeserta(payload);
+        } else {
+          showToast('Mode Simulasi Lokal', 'success');
+          resetBtnState(btnSubmit);
+        }
+
+      } catch (err) {
+        showToast('Terjadi kesalahan saat membaca berkas: ' + err.message, 'error');
+        resetBtnState(btnSubmit);
+      }
+      return false;
+    }
+
+    function resetBtnState(btn) {
+      if (!btn) return;
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i>Daftarkan Peserta';
+    }
+
+    function populateCabangGenerateDropdown() {
+      if (typeof google === 'undefined' || !google.script) return;
+      google.script.run.withSuccessHandler(function(res) {
+        if (res && res.success && res.data) {
+          listCabangGlobal = res.data;
+          
+          var selectGen = document.getElementById('selectCabangGenerate');
+          var selectDash = document.getElementById('filterDashboardKodeCabang');
+          var selectPen = document.getElementById('penilaianKodeCabang');
+
+          if (selectGen) {
+            selectGen.innerHTML = '<option value="ALL">-- Semua Cabang Lomba --</option>';
+            res.data.forEach(function(c) { selectGen.innerHTML += '<option value="' + c.kode + '">' + c.nama + '</option>'; });
+          }
+          if (selectDash) {
+            selectDash.innerHTML = '<option value="">-- Semua Cabang Lomba --</option>';
+            res.data.forEach(function(c) { selectDash.innerHTML += '<option value="' + c.kode + '">' + c.nama + '</option>'; });
+          }
+          if (selectPen) {
+            selectPen.innerHTML = '<option value="">-- Pilih Cabang --</option>';
+            res.data.forEach(function(c) { selectPen.innerHTML += '<option value="' + c.kode + '">' + c.nama + '</option>'; });
+            if (currentUser && currentUser.role === 'Dewan Hakim') {
+              selectPen.value = currentUser.kodeCabang;
+            }
+          }
+        }
+      }).apiGetCabangLombaOptions();
+    }
+
+    function loadHasilNilaiCabang() {
+      var selectDash = document.getElementById('filterDashboardKodeCabang');
+      var kode = selectDash ? selectDash.value : '';
+      var tbody = document.getElementById('tbodyHasilCabang');
+      if (!tbody || typeof google === 'undefined' || !google.script) return;
+
+      tbody.innerHTML = '<tr><td colspan="6" class="text-center p-4 text-slate-400"><i class="fa-solid fa-spinner fa-spin mr-2"></i>Memuat data penilaian...</td></tr>';
+
+      google.script.run.withSuccessHandler(function(res) {
+        if (!res || !res.success || !res.data || res.data.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="6" class="text-center p-4 text-slate-400">Belum ada data nilai masuk.</td></tr>';
+          return;
+        }
+        var html = '';
+        res.data.forEach(function(item) {
+          html += '<tr class="border-b hover:bg-slate-50">' +
+            '<td class="p-3 text-center font-bold text-emerald-700">#' + item.peringkat + '</td>' +
+            '<td class="p-3 font-medium text-slate-800">' + item.namaCabang + '</td>' +
+            '<td class="p-3 font-bold">' + item.nomorTampil + '</td>' +
+            '<td class="p-3">' + item.noPeserta + '</td>' +
+            '<td class="p-3">' + item.kabKota + '</td>' +
+            '<td class="p-3 text-right font-black text-slate-800">' + item.totalNilai + '</td>' +
+          '</tr>';
+        });
+        tbody.innerHTML = html;
+      }).apiGetHasilNilaiCabang(kode);
+    }
+
+    function handleGenerateNomor() {
+      var cabang = document.getElementById('selectCabangGenerate').value;
+      showToast('Mengacak & menerbitkan nomor tampil...', 'info');
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(function(res) {
+          if (res && res.success) {
+            showToast(res.message, 'success');
+            loadTableNomorTampil();
+          } else {
+            showToast('Gagal: ' + (res ? res.message : 'Terjadi kesalahan'), 'error');
+          }
+        }).apiGenerateNomorTampil(cabang);
+      }
+    }
+
+    function loadTableNomorTampil() {
+      var selectEl = document.getElementById('selectCabangGenerate');
+      var tbody = document.getElementById('table-nomor-tampil-body');
+      if (!selectEl || !tbody || typeof google === 'undefined' || !google.script) return;
+
+      var selectedValue = selectEl.value;
+
+      tbody.innerHTML = '<tr><td colspan="7" class="text-center py-8 text-slate-500"><i class="fa-solid fa-spinner fa-spin text-emerald-600 mr-2"></i> Memuat data nomor tampil...</td></tr>';
+
+      google.script.run
+        .withSuccessHandler(function(res) {
+          if (!res || !res.success || !res.data || res.data.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="7" class="text-center py-8 text-slate-400 font-medium">Belum ada data nomor tampil untuk cabang ini.<br><span class="text-xs text-slate-400 mt-1 inline-block">Silakan klik <strong>Acak & Generate Nomor Tampil</strong>.</span></td></tr>';
+            return;
+          }
+
+          var html = '';
+          res.data.forEach(function(item, index) {
+            var qrContent = encodeURIComponent(item.noPeserta + '|' + item.nomorTampil);
+            var qrUrl = 'https://quickchart.io/qr?text=' + qrContent + '&size=100';
+
+            html += '<tr class="hover:bg-slate-50 transition border-b border-slate-100">' +
+              '<td class="p-3.5 text-center font-semibold text-slate-600">' + (item.urutan || (index + 1)) + '</td>' +
+              '<td class="p-3.5 font-medium text-slate-800">' + item.kodeCabang + '</td>' +
+              '<td class="p-3.5 font-bold text-emerald-700">' + item.noPeserta + '</td>' +
+              '<td class="p-3.5 font-semibold text-slate-800">' + (item.namaPeserta || '-') + '</td>' +
+              '<td class="p-3.5 font-medium text-slate-600">' + (item.kabKota || '-') + '</td>' +
+              '<td class="p-3.5 font-bold text-slate-800">' + item.nomorTampil + '</td>' +
+              '<td class="p-3.5 text-center"><img src="' + qrUrl + '" alt="QR ' + item.nomorTampil + '" class="w-12 h-12 mx-auto rounded border border-slate-200 p-0.5 bg-white shadow-xs"></td>' +
+            '</tr>';
+          });
+
+          tbody.innerHTML = html;
+        })
+        .apiGetNomorTampil(selectedValue);
+    }
+
+    function onPenilaianCabangChange() {
+      var kode = document.getElementById('penilaianKodeCabang').value;
+      var selectNomor = document.getElementById('penilaianNomorTampil');
+      var wrapperAspek = document.getElementById('wrapperAspekPenilaian');
+      var containerAspek = document.getElementById('containerAspekPenilaian');
+
+      if (!kode) {
+        selectNomor.disabled = true;
+        selectNomor.innerHTML = '<option value="">-- Pilih Nomor Tampil --</option>';
+        wrapperAspek.classList.add('hidden');
+        return;
+      }
+
+      selectNomor.disabled = false;
+      fetchNomorTampilOptions(kode);
+
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(function(cabangList) {
+          var item = (cabangList || []).find(function(c) { return c.kodeCabang === kode; });
+          var aspekList = (item && item.aspekList && item.aspekList.length > 0) 
+            ? item.aspekList 
+            : ['Tajwid & Adab', 'Fashohah & Lagu', 'Kebenaran Bacaan/Gerakan'];
+
+          containerAspek.innerHTML = '';
+          aspekList.forEach(function(aspek, idx) {
+            containerAspek.innerHTML += '<div>' +
+              '<label class="block text-xs font-semibold text-slate-600 mb-1">' + aspek + '</label>' +
+              '<input type="number" id="nilai_' + (idx+1) + '" min="0" max="100" step="0.1" value="0" oninput="calculateTotalNilai()" required class="aspek-input w-full p-2 bg-white border border-slate-300 rounded-lg text-sm text-slate-800 focus:ring-2 focus:ring-emerald-500 outline-none">' +
+            '</div>';
+          });
+          wrapperAspek.classList.remove('hidden');
+          calculateTotalNilai();
+        }).apiGetDetailCabangPenilaian();
+      }
+    }
+
+    function fetchNomorTampilOptions(kodeCabang) {
+      if (!kodeCabang || typeof google === 'undefined' || !google.script) return;
+      google.script.run.withSuccessHandler(function(res) {
+        var select = document.getElementById('penilaianNomorTampil');
+        select.innerHTML = '<option value="">-- Pilih Nomor Tampil --</option>';
+        if (res && res.success && res.data) {
+          res.data.forEach(function(item) {
+            select.innerHTML += '<option value="' + item.nomorTampil + '">' + item.nomorTampil + ' (' + item.noPeserta + ')</option>';
+          });
+        }
+      }).apiGetNomorTampil(kodeCabang);
+    }
+
+    function onPenilaianNomorChange() {
+      var nomorTampil = document.getElementById('penilaianNomorTampil').value;
+      var kodeCabang = document.getElementById('penilaianKodeCabang').value;
+      var idJuri = (currentUser && currentUser.role === 'Dewan Hakim') ? currentUser.idJuri : 'JURI-1';
+
+      if (!nomorTampil || !kodeCabang || typeof google === 'undefined' || !google.script) return;
+
+      google.script.run.withSuccessHandler(function(res) {
+        if (res && res.success && res.data) {
+          var d = res.data;
+          for (var i = 1; i <= 6; i++) {
+            var input = document.getElementById('nilai_' + i);
+            if (input) input.value = d['nilai' + i] || 0;
+          }
+          document.getElementById('penilaianCatatan').value = d.catatan || '';
+          calculateTotalNilai();
+          showToast('Data nilai sebelumnya dimuat.', 'info');
+        }
+      }).apiGetNilaiJuri(nomorTampil, kodeCabang, idJuri);
+    }
+
+    function calculateTotalNilai() {
+      var total = 0;
+      document.querySelectorAll('.aspek-input').forEach(function(inp) {
+        total += parseFloat(inp.value) || 0;
+      });
+      document.getElementById('displayTotalNilai').innerText = total.toFixed(2);
+    }
+
+    function handleSimpanNilai(e) {
+      if (e && e.preventDefault) e.preventDefault();
+      var nomorTampil = document.getElementById('penilaianNomorTampil').value;
+      var kodeCabang = document.getElementById('penilaianKodeCabang').value;
+      var idJuri = (currentUser && currentUser.role === 'Dewan Hakim') ? currentUser.idJuri : 'JURI-1';
+      var catatan = document.getElementById('penilaianCatatan').value;
+
+      if (!nomorTampil || !kodeCabang) {
+        showToast('Pilih cabang dan nomor tampil terlebih dahulu!', 'warning');
+        return false;
+      }
+
+      var getVal = function(id) {
+        var el = document.getElementById(id);
+        return el ? el.value : 0;
+      };
+
+      var payload = {
+        nomorTampil: nomorTampil,
+        kodeCabang: kodeCabang,
+        idJuri: idJuri,
+        nilai1: getVal('nilai_1'),
+        nilai2: getVal('nilai_2'),
+        nilai3: getVal('nilai_3'),
+        nilai4: getVal('nilai_4'),
+        nilai5: getVal('nilai_5'),
+        nilai6: getVal('nilai_6'),
+        catatan: catatan
+      };
+
+      showToast('Menyimpan nilai juri...', 'info');
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(function(res) {
+          if (res && res.success) {
+            showToast(res.message, 'success');
+            loadDashboardData();
+          } else {
+            showToast('Gagal: ' + (res ? res.message : 'Kesalahan server'), 'error');
+          }
+        }).apiSimpanNilaiJuri(payload);
+      }
+      return false;
+    }
+
+    function printWindow(htmlContent) {
+      var win = window.open('', '_blank');
+      if (win) {
+        win.document.write(htmlContent);
+        win.document.close();
+      }
+    }
+
+    function cetakKartuPeserta() {
+      var cabang = document.getElementById('selectCabangGenerate').value;
+      showToast('Menyiapkan Kartu Peserta...', 'info');
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(printWindow).apiGetKartuPesertaHTML(cabang);
+      }
+    }
+
+    function cetakBeritaAcara() {
+      var selectElem = document.getElementById('selectCabangGenerate');
+      if (!selectElem) return;
+      var selectedKode = selectElem.value;
+      if (!selectedKode) {
+        showToast('Silakan pilih Cabang Lomba terlebih dahulu!', 'warning');
+        return;
+      }
+
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run
+          .withSuccessHandler(function(htmlContent) {
+            printWindow(htmlContent);
+          })
+          .withFailureHandler(function(err) {
+            showToast('Gagal mencetak Berita Acara: ' + err.message, 'error');
+          })
+          .apiGetBeritaAcaraHTML(selectedKode);
+      }
+    }
+
+    function cetakSKJuara() {
+      showToast('Menyiapkan SK Juara Umum...', 'info');
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(printWindow).apiGetSKJuaraHTML();
+      }
+    }
+
+    function loadTablePesertaDaerah() {
+      if (!currentUser || typeof google === 'undefined' || !google.script) return;
+      var daerah = currentUser.role === 'Admin Kabupaten/Kota' ? currentUser.daerah : 'ALL';
+      document.getElementById('labelDaerahPeserta').innerText = daerah;
+
+      google.script.run.withSuccessHandler(function(data) {
+        cachePesertaDaerah = data || [];
+        populateKabupatenFilter();
+        applyPesertaFilter();
+      }).apiGetPesertaByDaerah(daerah);
+    }
+
+    function populateKabupatenFilter() {
+      var selectKab = document.getElementById('filterKabupatenKota');
+      if (!selectKab) return;
+
+      var currentVal = selectKab.value;
+      selectKab.innerHTML = '<option value="">-- Semua Kabupaten/Kota --</option>';
+
+      var setKab = {};
+      cachePesertaDaerah.forEach(function(item) {
+        if (item.kabupatenKota) setKab[item.kabupatenKota] = true;
+      });
+      var listKab = Object.keys(setKab).sort();
+
+      listKab.forEach(function(kab) {
+        var opt = document.createElement('option');
+        opt.value = kab;
+        opt.textContent = kab;
+        selectKab.appendChild(opt);
+      });
+
+      if (listKab.indexOf(currentVal) !== -1) {
+        selectKab.value = currentVal;
+      }
+
+      updateCabangFilterOptions();
+    }
+
+    function onKabupatenFilterChange() {
+      updateCabangFilterOptions();
+      applyPesertaFilter();
+    }
+
+    function updateCabangFilterOptions() {
+      var selectKab = document.getElementById('filterKabupatenKota');
+      var selectCabang = document.getElementById('filterCabangLomba');
+      if (!selectKab || !selectCabang) return;
+
+      var selectedKab = selectKab.value;
+      var currentCabVal = selectCabang.value;
+
+      selectCabang.innerHTML = '<option value="">-- Semua Cabang Lomba --</option>';
+
+      var filteredByKab = selectedKab 
+        ? cachePesertaDaerah.filter(function(item) { return item.kabupatenKota === selectedKab; })
+        : cachePesertaDaerah;
+
+      var setCab = {};
+      filteredByKab.forEach(function(item) {
+        if (item.cabangLomba) setCab[item.cabangLomba] = true;
+      });
+      var listCabang = Object.keys(setCab).sort();
+
+      listCabang.forEach(function(cab) {
+        var opt = document.createElement('option');
+        opt.value = cab;
+        opt.textContent = cab;
+        selectCabang.appendChild(opt);
+      });
+
+      if (listCabang.indexOf(currentCabVal) !== -1) {
+        selectCabang.value = currentCabVal;
+      } else {
+        selectCabang.value = '';
+      }
+    }
+
+    function applyPesertaFilter() {
+      var selectKab = document.getElementById('filterKabupatenKota');
+      var selectCabang = document.getElementById('filterCabangLomba');
+      var selectedKab = selectKab ? selectKab.value : '';
+      var selectedCabang = selectCabang ? selectCabang.value : '';
+
+      var filteredData = cachePesertaDaerah.filter(function(item) {
+        var matchKab = !selectedKab || item.kabupatenKota === selectedKab;
+        var matchCabang = !selectedCabang || item.cabangLomba === selectedCabang;
+        return matchKab && matchCabang;
+      });
+
+      renderTablePesertaDaerah(filteredData);
+    }
+
+    function resetPesertaFilter() {
+      if (document.getElementById('filterKabupatenKota')) document.getElementById('filterKabupatenKota').value = '';
+      if (document.getElementById('filterCabangLomba')) document.getElementById('filterCabangLomba').value = '';
+      updateCabangFilterOptions();
+      applyPesertaFilter();
+    }
+
+    function renderTablePesertaDaerah(data) {
+      var tbody = document.getElementById('table-peserta-daerah-body');
+      if (!tbody) return;
+      tbody.innerHTML = '';
+
+      if (!data || data.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="9" class="text-center py-4 text-slate-400">Tidak ada data peserta yang sesuai filter.</td></tr>';
+        return;
+      }
+
+      data.forEach(function(item, index) {
+        tbody.innerHTML += '<tr class="border-b hover:bg-slate-50 transition">' +
+          '<td class="p-3 text-center">' + (index + 1) + '</td>' +
+          '<td class="p-3 font-bold text-emerald-800">' + item.noPeserta + '</td>' +
+          '<td class="p-3 font-semibold text-slate-800">' + item.namaPeserta + '</td>' +
+          '<td class="p-3">' + (item.jenisKelamin === 'Laki-laki' ? 'L' : 'P') + '</td>' +
+          '<td class="p-3">' + item.tanggalLahir + ' (' + item.usiaTahun + ' thn)</td>' +
+          '<td class="p-3">' + item.namaLPQ + '</td>' +
+          '<td class="p-3 font-medium">' + item.cabangLomba + '</td>' +
+          '<td class="p-3 text-center"><span class="px-2 py-0.5 text-[10px] font-bold rounded-full bg-emerald-100 text-emerald-700">' + (item.statusVerifikasi || 'TERVERIFIKASI') + '</span></td>' +
+          '<td class="p-3 text-center flex justify-center gap-1">' +
+            '<button onclick="openEditModal(\'' + item.idPeserta + '\')" class="p-1.5 text-blue-600 hover:bg-blue-50 rounded" title="Edit"><i class="fa-solid fa-pen-to-square"></i></button>' +
+            '<button onclick="handleDeletePeserta(\'' + item.idPeserta + '\')" class="p-1.5 text-red-600 hover:bg-red-50 rounded" title="Hapus"><i class="fa-solid fa-trash"></i></button>' +
+          '</td>' +
+        '</tr>';
+      });
+    }
+
+    function openEditModal(idPeserta) {
+      var item = cachePesertaDaerah.find(function(p) { return p.idPeserta === idPeserta; });
+      if (!item) return;
+
+      document.getElementById('editIdPeserta').value = item.idPeserta;
+      document.getElementById('editNamaPeserta').value = item.namaPeserta;
+      document.getElementById('editJenisKelamin').value = item.jenisKelamin;
+      document.getElementById('editTanggalLahir').value = item.tanggalLahir;
+      document.getElementById('editKategori').value = item.kategori;
+      document.getElementById('editCabangLomba').value = item.cabangLomba;
+      document.getElementById('editNamaLPQ').value = item.namaLPQ;
+      document.getElementById('editNoIzinOperasional').value = item.noIzinOperasional;
+
+      document.getElementById('modal-edit-peserta').classList.remove('hidden');
+    }
+
+    function closeEditModal() {
+      document.getElementById('modal-edit-peserta').classList.add('hidden');
+    }
+
+    function handleSaveEditPeserta(e) {
+      if (e && e.preventDefault) e.preventDefault();
+      var payload = {
+        idPeserta: document.getElementById('editIdPeserta').value,
+        namaPeserta: document.getElementById('editNamaPeserta').value,
+        jenisKelamin: document.getElementById('editJenisKelamin').value,
+        tanggalLahir: document.getElementById('editTanggalLahir').value,
+        kategori: document.getElementById('editKategori').value,
+        cabangLomba: document.getElementById('editCabangLomba').value,
+        namaLPQ: document.getElementById('editNamaLPQ').value,
+        noIzinOperasional: document.getElementById('editNoIzinOperasional').value
+      };
+
+      showToast('Memperbarui data peserta...', 'info');
+      if (typeof google !== 'undefined' && google.script) {
+        google.script.run.withSuccessHandler(function(res) {
+          if (res && res.success) {
+            showToast(res.message, 'success');
+            closeEditModal();
+            loadTablePesertaDaerah();
+          } else {
+            showToast('Gagal: ' + (res ? res.message : 'Terjadi kesalahan'), 'error');
+          }
+        }).apiUpdatePeserta(payload);
+      }
+      return false;
+    }
+
+    function handleDeletePeserta(idPeserta) {
+      if (confirm('Apakah Anda yakin ingin menghapus data peserta ini?')) {
+        showToast('Menghapus peserta...', 'info');
+        if (typeof google !== 'undefined' && google.script) {
+          google.script.run.withSuccessHandler(function(res) {
+            if (res && res.success) {
+              showToast(res.message, 'success');
+              loadTablePesertaDaerah();
+            } else {
+              showToast('Gagal: ' + (res ? res.message : 'Terjadi kesalahan'), 'error');
+            }
+          }).apiDeletePeserta(idPeserta);
+        }
+      }
+    }
+
+    // Ikat event listener submit setelah DOM siap sepenuhnya
+    document.addEventListener('DOMContentLoaded', function() {
+      var formLogin = document.getElementById('formLogin');
+      if (formLogin) {
+        formLogin.addEventListener('submit', handleLogin);
+      }
+    });
+  </script>
+</body>
+</html>
